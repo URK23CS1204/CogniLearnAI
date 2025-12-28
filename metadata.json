@@ -1,0 +1,5 @@
+{
+  "name": "CogniLearn AI",
+  "description": "An adaptive AI Tutor that summarizes topics, generates custom quizzes, tracks your learning performance, and predicts exam readiness using the Gemini API.",
+  "requestFramePermissions": []
+}
